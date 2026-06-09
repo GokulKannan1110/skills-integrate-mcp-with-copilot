@@ -192,6 +192,23 @@ button:hover {
   display: none;
 }
 
+.dashboard-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 5px;
+  background-color: #e8f0fe;
+  margin-bottom: 10px;
+}
+
+#auth-container {
+  max-width: 500px;
+}
+
+#login-panel {
+  display: grid;
+  gap: 20px;
+}
+
 footer {
   text-align: center;
   margin-top: 30px;
